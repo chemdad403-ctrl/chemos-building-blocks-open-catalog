@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "CHEMOS Open Non-GMP Small-Molecule & Cyclic Peptide Building Block Structure Catalog"
+message: "If you use this building-block structure dataset in cheminformatics, virtual screening, or synthesis planning workflows, please cite it as below."
+type: dataset
+authors:
+  - name: "CHEMOS (Chongqing Botao Biotechnology Co., Ltd.)"
+    city: "Chongqing"
+    country: "CN"
+    website: "https://chemos.com"
+version: "2026.12"
+date-released: "2026-12-16"
+url: "https://chemos.com/building-blocks/"
+license: "CC-BY-4.0"
+keywords:
+  - building blocks
+  - small molecules
+  - cyclic peptides
+  - pharmaceutical intermediates
+  - ICH Q11 RSM
+  - cheminformatics
+  - RDKit
+  - SMILES

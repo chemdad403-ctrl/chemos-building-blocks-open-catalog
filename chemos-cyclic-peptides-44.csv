@@ -1,0 +1,45 @@
+catalog_id,name,cas,smiles,inchikey,product_url
+fmoc-asp-oall-oh,Fmoc-Asp(OAll)-OH,146982-24-3,C=CCOC(=O)C[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,FBNFRRNBFASDKS-IBGZPJMESA-N,https://chemos.com/products/fmoc-asp-oall-oh/
+fmoc-7-me-trp-oh,Fmoc-7-Me-Trp-OH,,Cc1cccc2c(C[C@H](NC(=O)OCC3c4ccccc4-c4ccccc43)C(=O)O)c[nH]c12,LIHWPPTURGLCAT-DEOSSOPVSA-N,https://chemos.com/products/fmoc-7-me-trp-oh/
+fmoc-phe-4-och2ch2nhboc-oh,Fmoc-Phe(4-OCH2CH2NHBoc)-OH,,CC(C)(C)OC(=O)NCCOc1ccc(C[C@H](NC(=O)OCC2c3ccccc3-c3ccccc32)C(=O)O)cc1,BQFZEDGXSYOUAW-MHZLTWQESA-N,https://chemos.com/products/fmoc-phe-4-och2ch2nhboc-oh/
+fmoc-thpgly-oh,Fmoc-ThpGly-OH,285996-72-7,O=C(NC1(C(=O)O)CCOCC1)OCC1c2ccccc2-c2ccccc21,FBTUQOKQROVXAO-UHFFFAOYSA-N,https://chemos.com/products/fmoc-thpgly-oh/
+fmoc-3-pal-oh,Fmoc-3-Pal-OH,,O=C(N[C@@H](Cc1cccnc1)C(=O)O)OCC1c2ccccc2-c2ccccc21,JQLPMTXRCLXOJO-NRFANRHFSA-N,https://chemos.com/products/fmoc-3-pal-oh/
+fmoc-lys-ac-oh,Fmoc-Lys(Ac)-OH,159766-56-0,CC(=O)NCCCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,HQLBYVWJOXITAM-NRFANRHFSA-N,https://chemos.com/products/fmoc-lys-ac-oh/
+fmoc-hhc-trt-oh,Fmoc-Hhc(Trt)-OH,,O=C(N[C@@H](CCCSC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O)OCC1c2ccccc2-c2ccccc21,POEDPRJPBCNZHB-BHVANESWSA-N,https://chemos.com/products/fmoc-hhc-trt-oh/
+fmoc-hph-3-5-f2-4-cf3-oh,"Fmoc-Hph(3,5-F2,4-CF3)-OH",,O=C(N[C@@H](CCc1cc(F)c(C(F)(F)F)c(F)c1)C(=O)O)OCC1c2ccccc2-c2ccccc21,NXEIEGXQRYYGCH-QFIPXVFZSA-N,https://chemos.com/products/fmoc-hph-3-5-f2-4-cf3-oh/
+fmoc-n-et-phe-4-me-oh,Fmoc-N-Et-Phe(4-Me)-OH,,CCN(C(=O)OCC1c2ccccc2-c2ccccc21)[C@@H](Cc1ccc(C)cc1)C(=O)O,CZMWSWHQFZWAHZ-VWLOTQADSA-N,https://chemos.com/products/fmoc-n-et-phe-4-me-oh/
+l-threoninol,L-Threoninol,3228-51-1,C[C@@H](O)[C@H](N)CO,MUVQIIBPDFTEKM-QWWZWVQMSA-N,https://chemos.com/products/l-threoninol/
+fmoc-lys-alloc-oh,Fmoc-Lys(Alloc)-OH,146982-27-6,C=CCOC(=O)NCCCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,OJBNDXHENJDCBA-QFIPXVFZSA-N,https://chemos.com/products/fmoc-lys-alloc-oh/
+fmoc-n-me-ile-oh,Fmoc-N-Me-Ile-OH,138775-22-1,CC[C@H](C)[C@@H](C(=O)O)N(C)C(=O)OCC1c2ccccc2-c2ccccc21,IQIOLCJHRZWOLS-XOBRGWDASA-N,https://chemos.com/products/fmoc-n-me-ile-oh/
+fmoc-2-nal-oh,Fmoc-2-Nal-OH,112883-43-9,O=C(N[C@@H](Cc1ccc2ccccc2c1)C(=O)O)OCC1c2ccccc2-c2ccccc21,JYUTZJVERLGMQZ-SANMLTNESA-N,https://chemos.com/products/fmoc-2-nal-oh/
+fmoc-pen-trt-oh,Fmoc-Pen(Trt)-OH,201531-88-6,CC(C)(SC(c1ccccc1)(c1ccccc1)c1ccccc1)[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,XSGMGAINOILNJR-PGUFJCEWSA-N,https://chemos.com/products/fmoc-pen-trt-oh/
+fmoc-cys-stbu-oh,Fmoc-Cys(StBu)-OH,73724-43-3,CC(C)(C)SSC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,ZDUMTHLUTJOUML-IBGZPJMESA-N,https://chemos.com/products/fmoc-cys-stbu-oh/
+fmoc-d-tyr-tbu-oh,Fmoc-D-Tyr(tBu)-OH,118488-18-9,CC(C)(C)Oc1ccc(C[C@@H](NC(=O)OCC2c3ccccc3-c3ccccc32)C(=O)O)cc1,JAUKCFULLJFBFN-RUZDIDTESA-N,https://chemos.com/products/fmoc-d-tyr-tbu-oh/
+1-3-5-triacryloylhexahydro-1-3-5-triazine-tata,"1,3,5-Triacryloylhexahydro-1,3,5-triazine (TATA)",959-52-4,C=CC(=O)N1CN(C(=O)C=C)CN(C(=O)C=C)C1,FYBFGAFWCBMEDG-UHFFFAOYSA-N,https://chemos.com/products/1-3-5-triacryloylhexahydro-1-3-5-triazine-tata/
+fmoc-n-me-ala-oh,Fmoc-N-Me-Ala-OH,84000-07-7,C[C@@H](C(=O)O)N(C)C(=O)OCC1c2ccccc2-c2ccccc21,JOFHWKQIQLPZTC-LBPRGKRZSA-N,https://chemos.com/products/fmoc-n-me-ala-oh/
+fmoc-l-aze-oh,Fmoc-L-Aze-OH,136552-06-2,O=C(O)[C@@H]1CCN1C(=O)OCC1c2ccccc2-c2ccccc21,BXRZCDISGRVJCA-KRWDZBQOSA-N,https://chemos.com/products/fmoc-l-aze-oh/
+fmoc-d-cys-trt-oh,Fmoc-D-Cys(Trt)-OH,167015-11-4,O=C(N[C@H](CSC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O)OCC1c2ccccc2-c2ccccc21,KLBPUVPNPAJWHZ-UUWRZZSWSA-N,https://chemos.com/products/fmoc-d-cys-trt-oh/
+fmoc-d-2-nal-oh,Fmoc-D-2-Nal-OH,138774-94-4,O=C(N[C@H](Cc1ccc2ccccc2c1)C(=O)O)OCC1c2ccccc2-c2ccccc21,JYUTZJVERLGMQZ-AREMUKBSSA-N,https://chemos.com/products/fmoc-d-2-nal-oh/
+fmoc-cit-oh,Fmoc-Cit-OH,133174-15-9,NC(=O)NCCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,NBMSMZSRTIOFOK-SFHVURJKSA-N,https://chemos.com/products/fmoc-cit-oh/
+fmoc-glu-oall-oh,Fmoc-Glu(OAll)-OH,133464-46-7,C=CCOC(=O)CC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,LRBARFFNYOKIAX-FQEVSTJZSA-N,https://chemos.com/products/fmoc-glu-oall-oh/
+fmoc-dab-alloc-oh,Fmoc-Dab(Alloc)-OH,204316-32-5,C=CCOC(=O)NCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,YIVBOSPUFNDYMF-FQEVSTJZSA-N,https://chemos.com/products/fmoc-dab-alloc-oh/
+fmoc-d-asn-trt-oh,Fmoc-D-Asn(Trt)-OH,180570-71-2,O=C(C[C@@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O)NC(c1ccccc1)(c1ccccc1)c1ccccc1,KJYAFJQCGPUXJY-UUWRZZSWSA-N,https://chemos.com/products/fmoc-d-asn-trt-oh/
+fmoc-n-me-phe-oh,Fmoc-N-Me-Phe-OH,77128-73-5,CN(C(=O)OCC1c2ccccc2-c2ccccc21)[C@@H](Cc1ccccc1)C(=O)O,GBROUWPNYVBLFO-QHCPKHFHSA-N,https://chemos.com/products/fmoc-n-me-phe-oh/
+fmoc-me-phe-oh,Fmoc-α-Me-Phe-OH,,C[C@@](Cc1ccccc1)(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,KLBKBAAOPOXFSK-VWLOTQADSA-N,https://chemos.com/products/fmoc-me-phe-oh/
+fmoc-phg-oh,Fmoc-Phg-OH,102410-65-1,O=C(N[C@H](C(=O)O)c1ccccc1)OCC1c2ccccc2-c2ccccc21,PCJHOCNJLMFYCV-NRFANRHFSA-N,https://chemos.com/products/fmoc-phg-oh/
+fmoc-hyp-carbamate-oh,Fmoc-Hyp(OC(O)NHCH2CH2NHBoc)-OH,187223-15-0,CC(C)(C)OC(=O)NCCNC(=O)O[C@@H]1C[C@@H](C(=O)O)N(C(=O)OCC2c3ccccc3-c3ccccc32)C1,PFVAFJSUWCTINJ-HXOBKFHXSA-N,https://chemos.com/products/fmoc-hyp-carbamate-oh/
+fmoc-ac5c-oh,Fmoc-Ac5c-OH,117322-30-2,O=C(NC1(C(=O)O)CCCC1)OCC1c2ccccc2-c2ccccc21,IECZEINPZOFWNU-UHFFFAOYSA-N,https://chemos.com/products/fmoc-ac5c-oh/
+fmoc-tic-oh,Fmoc-Tic-OH,136030-33-6,O=C(O)[C@@H]1Cc2ccccc2CN1C(=O)OCC1c2ccccc2-c2ccccc21,LIRBCUNCXDZOOU-QHCPKHFHSA-N,https://chemos.com/products/fmoc-tic-oh/
+fmoc-pip-oh,Fmoc-Pip-OH,86069-86-5,O=C(O)[C@@H]1CCCCN1C(=O)OCC1c2ccccc2-c2ccccc21,CKLAZLINARHOTG-IBGZPJMESA-N,https://chemos.com/products/fmoc-pip-oh/
+fmoc-n-me-cpg-oh,Fmoc-N-Me-Cpg-OH,,CN(C(=O)OCC1c2ccccc2-c2ccccc21)[C@H](C(=O)O)C1CCCC1,WOAPUHMPKSQFJV-NRFANRHFSA-N,https://chemos.com/products/fmoc-n-me-cpg-oh/
+fmoc-npg-oh,Fmoc-Npg-OH,,CC(C)(C)C[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,RPLVCXKSSXJFDS-IBGZPJMESA-N,https://chemos.com/products/fmoc-npg-oh/
+fmoc-cys-trt-oh,Fmoc-Cys(Trt)-OH,103213-32-7,O=C(N[C@@H](CSC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)O)OCC1c2ccccc2-c2ccccc21,KLBPUVPNPAJWHZ-UMSFTDKQSA-N,https://chemos.com/products/fmoc-cys-trt-oh/
+2-chlorotrityl-chloride,2-Chlorotrityl chloride,42074-68-0,Clc1ccccc1C(Cl)(c1ccccc1)c1ccccc1,JFLSOKIMYBSASW-UHFFFAOYSA-N,https://chemos.com/products/2-chlorotrityl-chloride/
+fmoc-cys-acm-oh,Fmoc-Cys(Acm)-OH,86060-81-3,CC(=O)NCSC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,CSMYOORPUGPKAP-IBGZPJMESA-N,https://chemos.com/products/fmoc-cys-acm-oh/
+fmoc-dab-boc-oh,Fmoc-Dab(Boc)-OH,125238-99-5,CC(C)(C)OC(=O)NCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,LIWKOFAHRLBNMG-FQEVSTJZSA-N,https://chemos.com/products/fmoc-dab-boc-oh/
+fmoc-harg-oh,Fmoc-hArg-OH,776277-76-0,N=C(N)NCCCC[C@H](NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)O,QRELIJBJYZHTQU-IBGZPJMESA-N,https://chemos.com/products/fmoc-harg-oh/
+fmoc-1-nal-oh-l,Fmoc-1-Nal-OH (L),96402-49-2,O=C(N[C@@H](Cc1cccc2ccccc12)C(=O)O)OCC1c2ccccc2-c2ccccc21,ORWNVJDLEMVDLV-SANMLTNESA-N,https://chemos.com/products/fmoc-1-nal-oh-l/
+fmoc-n-me-asp-otbu-oh-l,Fmoc-N-Me-Asp(OtBu)-OH (L),,CN(C(=O)OCC1c2ccccc2-c2ccccc21)[C@@H](CC(=O)OC(C)(C)C)C(=O)O,CYWWLVIEAOUXGW-FQEVSTJZSA-N,https://chemos.com/products/fmoc-n-me-asp-otbu-oh-l/
+fmoc-d-tyr-et-oh,Fmoc-D-Tyr(Et)-OH,162502-65-0,CCOc1ccc(C[C@@H](NC(=O)OCC2c3ccccc3-c3ccccc32)C(=O)O)cc1,XUKUVROJKPSLLU-XMMPIXPASA-N,https://chemos.com/products/fmoc-d-tyr-et-oh/
+fmoc-7-aza-trp-oh,Fmoc-7-aza-Trp-OH,737007-45-3,O=C(N[C@@H](Cc1c[nH]c2ncccc12)C(=O)O)OCC1c2ccccc2-c2ccccc21,SEWQKWXKJVYKOO-QFIPXVFZSA-N,https://chemos.com/products/fmoc-7-aza-trp-oh/
+fmoc-chg-oh,Fmoc-Chg-OH,161321-36-4,O=C(N[C@H](C(=O)O)C1CCCCC1)OCC1c2ccccc2-c2ccccc21,BWQQGHPODCJZDB-NRFANRHFSA-N,https://chemos.com/products/fmoc-chg-oh/
